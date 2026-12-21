@@ -404,9 +404,10 @@ video {
 
 .class-work-card img {
   width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
+  height: 250px;
+  object-fit: contain;
   object-position: center;
+  background: #F5F0E8;
   border-radius: 10px;
 }
 
@@ -540,23 +541,40 @@ footer {
     -webkit-overflow-scrolling: touch;
   }
 
-  .menu a {
-    flex: 0 0 auto;
-    font-size: .9em;
-    letter-spacing: 0;
-    padding: .4em .7em;
-  }
+  /* 手機版導覽列：維持單行並縮小 */
 
-  .menu a + a {
-    border-left: 1px solid var(--c4);
-  }
+.menu {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: center;
+  overflow: visible;
+  border-radius: 18px;
+  padding: .35em .4em;
+  gap: 2px;
+}
 
-  .menu input {
-    flex: 0 0 90px;
-    width: 90px;
-    padding: .35em .6em;
-    font-size: .85em;
-  }
+.menu a {
+  flex: 1 1 auto;
+  min-width: 0;
+  text-align: center;
+  font-size: clamp(9px, 2.5vw, 13px);
+  letter-spacing: 0;
+  padding: .3em .15em;
+  white-space: nowrap;
+}
+
+.menu a + a {
+  border-left: 1px solid var(--c4);
+}
+
+.menu input {
+  flex: 0 1 65px;
+  width: 65px;
+  min-width: 0;
+  padding: .25em .3em;
+  font-size: 11px;
+}
 
   /* 自我介紹 */
 
@@ -655,8 +673,11 @@ footer {
   }
 
   .class-work-card img {
-    aspect-ratio: 16 / 9;
-  }
+  width: 100%;
+  height: 220px;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
 
   /* 創作心得 */
 
@@ -903,8 +924,7 @@ footer {
           <audio controls>
             <source src="assets/audio/4.mp3" type="audio/mpeg">
           </audio>
-
-          
+            <figcaption>10/06</figcaption>
 
         </article>
 
@@ -912,10 +932,67 @@ footer {
 
         <article class="class-work-card">
 
-          <h3>🎬 作品二：CSS Basics</h3>
+          <h3>🎧 作品二：Suno AI</h3>
 
-          <img src="assets/images/作品2.png" alt="北海道薄野街道">
-              <figcaption>Solar System</figcaption>
+          <img src="assets/images/suno.png" alt="Suno">
+              <figcaption>10/13</figcaption>
+
+        </article>
+
+        <article class="class-work-card">
+
+          <h3>🎧 作品三：微電影</h3>
+
+          <video controls>
+            <source src="assets/video/微電影.MP4" type="video/mp4">
+          </video>
+              <figcaption>10/20</figcaption>
+
+        </article>
+
+        <!-- 課堂圖片 -->
+
+      </div>
+
+      <div class="class-work-grid">
+
+        <!-- 課堂音訊 -->
+        
+        <article class="class-work-card">
+
+          <h3>🎧 作品四：網頁開發工具</h3>
+
+          <img src="assets/images/網頁開發工具.jpg" alt="網頁開發工具">
+              <figcaption>11/03</figcaption>
+
+        </article>
+
+        <article class="class-work-card">
+
+          <h3>🎧 作品五：個人網站規劃稿</h3>
+
+          <img src="assets/images/規劃稿.jpeg" alt="規劃稿">
+              <figcaption>11/03</figcaption>
+
+        </article>
+
+
+
+        <article class="class-work-card">
+
+          <h3>🎬 作品六：新人報到表單設計</h3>
+
+          <img src="assets/images/新人報到表單.png" alt="新人報到表單">
+              <figcaption>11/24</figcaption>
+
+        </article>
+
+        <article class="class-work-card">
+
+          <h3>🎬 作品七：CSS Basics</h3>
+
+          <img src="assets/images/作品2.png" alt="solar system">
+              <figcaption>12/01</figcaption>
 
         </article>
 
@@ -923,14 +1000,24 @@ footer {
 
         <article class="class-work-card">
 
-          <h3>🖼️ 作品三：CSS Hands-on</h3>
+          <h3>🖼️ 作品八：CSS Hands-on</h3>
 
-          <img src="assets/images/作品3.png" alt="北海道薄野街道">
-              <figcaption>我的社團招生頁</figcaption>
+          <img src="assets/images/作品3.png" alt="攝影社">
+              <figcaption>12/08</figcaption>
+
+        </article>
+
+        <article class="class-work-card">
+
+          <h3>🖼️ 作品九：HTML與CSS網頁實作</h3>
+
+          <img src="assets/images/光影.png" alt="北海道薄野街道">
+              <figcaption>12/15</figcaption>
 
         </article>
 
       </div>
+
 
     </section>
 
